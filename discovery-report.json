@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-11-29T13:36:51+00:00",
+  "checked_at": "2026-11-30T15:51:01+00:00",
   "errors": [],
   "queries": [
-    "AI agent prompts language:Markdown",
     "awesome prompts language:Markdown",
-    "prompt templates language:Markdown"
+    "prompt templates language:Markdown",
+    "yapay zeka prompt şablonları language:Markdown"
   ],
-  "records_updated": 8,
-  "repositories_found": 5,
-  "repositories_scanned": 5,
+  "records_updated": 6,
+  "repositories_found": 4,
+  "repositories_scanned": 4,
   "truncated_repositories": []
 }
