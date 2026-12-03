@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-01T22:53:57+00:00",
+  "checked_at": "2026-12-03T04:02:04+00:00",
   "errors": [],
   "queries": [
-    "prompt templates language:Markdown",
     "yapay zeka prompt şablonları language:Markdown",
-    "KI Prompt Vorlagen language:Markdown"
+    "KI Prompt Vorlagen language:Markdown",
+    "modèles de prompts IA language:Markdown"
   ],
-  "records_updated": 6,
-  "repositories_found": 4,
-  "repositories_scanned": 4,
+  "records_updated": 0,
+  "repositories_found": 0,
+  "repositories_scanned": 0,
   "truncated_repositories": []
 }
