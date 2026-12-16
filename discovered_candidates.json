@@ -431,6 +431,90 @@
     "usage_notes": "Otomatik keşif; modelde denenmiş ya da içerikçe onaylanmış olduğu anlamına gelmez.",
     "warnings": []
   },
+  "discovered-b57883be07ab1d2c450782e4": {
+    "aciklama": "agenvoy/skill-extract-official-guide deposundaki offical_guide/claude.md kaydından keşfedildi. Kaynak ve lisans ayrıntısını incele.",
+    "aciklama_en": "Discovered from agenvoy/skill-extract-official-guide/offical_guide/claude.md. Check the source and redistribution status.",
+    "ad": "Claude",
+    "categories": [
+      "genel",
+      "kod",
+      "inceleme",
+      "ozet",
+      "yazi",
+      "veri",
+      "gorsel",
+      "ajan"
+    ],
+    "description": "agenvoy/skill-extract-official-guide deposundan otomatik keşfedilen kayıt.",
+    "dil": "en",
+    "dil_inceleme": "language_guess",
+    "evidence": {
+      "kind": "source_only",
+      "rated_tasks": 0
+    },
+    "guven": "topluluk",
+    "kategori": "kod",
+    "kaynak": {
+      "adres": "https://github.com/agenvoy/skill-extract-official-guide/blob/master/offical_guide/claude.md",
+      "depo": "agenvoy/skill-extract-official-guide",
+      "lisans": "MIT",
+      "tarih": "2026-12-12",
+      "yazar": "agenvoy",
+      "yol": "offical_guide/claude.md"
+    },
+    "kaynak_adi": "agenvoy",
+    "kimlik": "discovered-b57883be07ab1d2c450782e4",
+    "limitations": [
+      "Otomatik sınıflandırma; uzman incelemesi değildir."
+    ],
+    "metin": "",
+    "model": "claude",
+    "model_families": [
+      "claude"
+    ],
+    "model_fit": [
+      {
+        "basis": "repository_metadata",
+        "checked_at": "2026-12-12",
+        "family": "claude",
+        "model_id": null,
+        "model_version": null,
+        "provider": "claude",
+        "tested": false
+      }
+    ],
+    "redistribution": "link_only",
+    "review_status": "candidate",
+    "risk_level": "moderate",
+    "risk_tags": [
+      "instruction_override",
+      "rights_or_extraction_unverified"
+    ],
+    "sensitivity": "none",
+    "tags": [
+      "otomatik-kesif",
+      "aday"
+    ],
+    "tarama": [
+      "instruction_override",
+      "rights_or_extraction_unverified"
+    ],
+    "task_types": [
+      "genel",
+      "kod",
+      "inceleme",
+      "ozet",
+      "yazi",
+      "veri",
+      "gorsel",
+      "ajan"
+    ],
+    "usage_notes": "Otomatik keşif; modelde denenmiş ya da içerikçe onaylanmış olduğu anlamına gelmez.",
+    "warnings": [
+      "Tam metin otomatik yayımlanmadı; kaynağı açıp incele.",
+      "Otomatik tarama işareti: instruction_override. Bu etiket inceleme önerisidir, konuya göre gizleme değildir."
+    ]
+  },
   "discovered-bcc78930e7a562c2ab62f2fd": {
     "aciklama": "redamancy231-create/independent-review-toolkit deposundaki prompts/adversarial.md kaydından keşfedildi. Kaynak ve lisans ayrıntısını incele.",
     "aciklama_en": "Discovered from redamancy231-create/independent-review-toolkit/prompts/adversarial.md. Check the source and redistribution status.",
@@ -498,6 +582,85 @@
     "usage_notes": "Otomatik keşif; modelde denenmiş ya da içerikçe onaylanmış olduğu anlamına gelmez.",
     "warnings": [
       "Dosya prompt benzeri göründü ancak çıkarılabilir bir prompt bölümü bulunamadı."
+    ]
+  },
+  "discovered-c439904efd4a9a5251cea4af": {
+    "aciklama": "agenvoy/skill-extract-official-guide deposundaki SKILL.md kaydından keşfedildi. Kaynak ve lisans ayrıntısını incele.",
+    "aciklama_en": "Discovered from agenvoy/skill-extract-official-guide/SKILL.md. Check the source and redistribution status.",
+    "ad": "Skill",
+    "categories": [
+      "genel",
+      "kod",
+      "inceleme",
+      "ozet",
+      "veri",
+      "gorsel",
+      "ajan"
+    ],
+    "description": "agenvoy/skill-extract-official-guide deposundan otomatik keşfedilen kayıt.",
+    "dil": "zh",
+    "dil_inceleme": "language_guess",
+    "evidence": {
+      "kind": "source_only",
+      "rated_tasks": 0
+    },
+    "guven": "topluluk",
+    "kategori": "kod",
+    "kaynak": {
+      "adres": "https://github.com/agenvoy/skill-extract-official-guide/blob/master/SKILL.md",
+      "depo": "agenvoy/skill-extract-official-guide",
+      "lisans": "MIT",
+      "tarih": "2026-12-12",
+      "yazar": "agenvoy",
+      "yol": "SKILL.md"
+    },
+    "kaynak_adi": "agenvoy",
+    "kimlik": "discovered-c439904efd4a9a5251cea4af",
+    "limitations": [
+      "Otomatik sınıflandırma; uzman incelemesi değildir."
+    ],
+    "metin": "",
+    "model": "genel",
+    "model_families": [
+      "genel"
+    ],
+    "model_fit": [
+      {
+        "basis": "repository_metadata",
+        "checked_at": "2026-12-12",
+        "family": "genel",
+        "model_id": null,
+        "model_version": null,
+        "provider": "any",
+        "tested": false
+      }
+    ],
+    "redistribution": "link_only",
+    "review_status": "candidate",
+    "risk_level": "unknown",
+    "risk_tags": [
+      "rights_or_extraction_unverified"
+    ],
+    "sensitivity": "none",
+    "tags": [
+      "otomatik-kesif",
+      "aday"
+    ],
+    "tarama": [
+      "rights_or_extraction_unverified"
+    ],
+    "task_types": [
+      "genel",
+      "kod",
+      "inceleme",
+      "ozet",
+      "veri",
+      "gorsel",
+      "ajan"
+    ],
+    "usage_notes": "Otomatik keşif; modelde denenmiş ya da içerikçe onaylanmış olduğu anlamına gelmez.",
+    "warnings": [
+      "Kaynakta ek atıf veya kişisel veri işareti var; tam metin yerine kaynak bağlantısı gösteriliyor."
     ]
   },
   "discovered-cca3cc4dfc347ed238e74317": {
@@ -600,7 +763,7 @@
       "adres": "https://github.com/magiruuvelvet/llm-prompts/blob/master/tools/claude-prompt-engineer.md",
       "depo": "magiruuvelvet/llm-prompts",
       "lisans": "bilinmiyor",
-      "tarih": "2026-10-28",
+      "tarih": "2026-12-09",
       "yazar": "magiruuvelvet",
       "yol": "tools/claude-prompt-engineer.md"
     },
@@ -617,7 +780,7 @@
     "model_fit": [
       {
         "basis": "repository_metadata",
-        "checked_at": "2026-10-28",
+        "checked_at": "2026-12-09",
         "family": "claude",
         "model_id": null,
         "model_version": null,
