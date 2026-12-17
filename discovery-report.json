@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-16T15:30:20+00:00",
+  "checked_at": "2026-12-17T11:06:09+00:00",
   "errors": [],
   "queries": [
-    "LLM prompt library language:Markdown",
     "system prompts language:Markdown",
-    "AI agent prompts language:Markdown"
+    "AI agent prompts language:Markdown",
+    "awesome prompts language:Markdown"
   ],
   "records_updated": 5,
   "repositories_found": 3,
