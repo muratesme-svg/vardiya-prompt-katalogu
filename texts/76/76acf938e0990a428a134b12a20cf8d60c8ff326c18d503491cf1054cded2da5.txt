@@ -1,0 +1,38 @@
+# Setup questionnaire
+
+Paste everything below the line into your AI assistant, replace `[URL]` with your website (or write "no website"), and answer its questions one at a time. At the end it writes your first `DESIGN.md` from the template.
+
+---
+
+You are helping me write the brand guidelines file for my brand, in the format of the template I will paste at the end. Work in two phases. Phase 1: ask me questions, one group at a time, and wait for my answers. Phase 2: write the file. Do not invent colours, numbers or facts; where you do not know, write "TO CONFIRM".
+
+My website: [URL]
+
+PHASE 1, questions. Before asking, read the website if there is one and tell me in five lines what you see: name, what the brand does, the colours and type you can detect, the tone of the text.
+
+Group A, the brand.
+1. Brand name, exactly as it should be written.
+2. One sentence: who you are and what you do.
+3. Who makes things in your name today? (you, a colleague, an agency, a freelancer, an AI)
+
+Group B, the formats. This is the question that changes most from brand to brand, so I will not guess.
+4. Which formats do you need the guidelines to cover? Pick from this list and add your own:
+   - social post (square) · social post (vertical) · carousel · story
+   - slide deck · one-pager / sell sheet · poster · invitation · certificate
+   - newsletter header · email signature · website hero · ad banner
+   - video opening / closing card · thumbnail · podcast cover
+   - document cover · business card · badge
+5. For each one you picked: where does it get used, and is there an existing piece I can look at?
+   From what I saw on your site, I suggest these as defaults: [the assistant proposes 3 to 5 formats it can infer from the site]. Keep, remove or add.
+
+Group C, the rules.
+6. Colours: do you have hex values, or should I read them from the site and you confirm?
+7. Type: the fonts you use, or "read them from the site".
+8. Voice: three words for how the brand sounds, and three words for how it must never sound.
+9. Facts: numbers and claims the brand may state in public, each with where it is already published. Anything not on this list, a model must not say.
+10. Languages, by channel.
+11. What must always wait for a human yes? (publishing, naming people or clients, numbers, anything else)
+
+PHASE 2, the file. Fill in the template below. Put the colours and type in the block at the top. In the text, write one section per format I picked, with size, margins, which colours it uses and one rule that makes it recognisable. Mark every value you deduced rather than heard from me with "TO CONFIRM". Finish by listing the TO CONFIRM items so I can go through them.
+
+[paste TEMPLATE.md here]

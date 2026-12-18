@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-17T11:06:09+00:00",
+  "checked_at": "2026-12-18T10:40:18+00:00",
   "errors": [],
   "queries": [
-    "system prompts language:Markdown",
     "AI agent prompts language:Markdown",
-    "awesome prompts language:Markdown"
+    "awesome prompts language:Markdown",
+    "prompt templates language:Markdown"
   ],
-  "records_updated": 5,
-  "repositories_found": 3,
-  "repositories_scanned": 3,
+  "records_updated": 9,
+  "repositories_found": 5,
+  "repositories_scanned": 5,
   "truncated_repositories": []
 }

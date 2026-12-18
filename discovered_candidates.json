@@ -1,4 +1,73 @@
 {
+  "discovered-170e26226021e4449a2109e2": {
+    "aciklama": "romulodelgado/brand-context deposundaki SETUP-PROMPT.md kaydından keşfedildi. Kaynak ve lisans ayrıntısını incele.",
+    "aciklama_en": "Discovered from romulodelgado/brand-context/SETUP-PROMPT.md. Check the source and redistribution status.",
+    "ad": "Setup Prompt",
+    "categories": [
+      "genel",
+      "yazi",
+      "gorsel",
+      "yaratici",
+      "ajan"
+    ],
+    "description": "romulodelgado/brand-context deposundan otomatik keşfedilen kayıt.",
+    "dil": "en",
+    "dil_inceleme": "language_guess",
+    "evidence": {
+      "kind": "source_only",
+      "rated_tasks": 0
+    },
+    "guven": "topluluk",
+    "kategori": "yazi",
+    "kaynak": {
+      "adres": "https://github.com/romulodelgado/brand-context/blob/main/SETUP-PROMPT.md",
+      "depo": "romulodelgado/brand-context",
+      "lisans": "MIT",
+      "tarih": "2026-12-04",
+      "yazar": "romulodelgado",
+      "yol": "SETUP-PROMPT.md"
+    },
+    "kaynak_adi": "romulodelgado",
+    "kimlik": "discovered-170e26226021e4449a2109e2",
+    "limitations": [
+      "Otomatik sınıflandırma; uzman incelemesi değildir."
+    ],
+    "metin": "# Setup questionnaire\n\nPaste everything below the line into your AI assistant, replace `[URL]` with your website (or write \"no website\"), and answer its questions one at a time. At the end it writes your first `DESIGN.md` from the template.\n\n---\n\nYou are helping me write the brand guidelines file for my brand, in the format of the template I will paste at the end. Work in two phases. Phase 1: ask me questions, one group at a time, and wait for my answers. Phase 2: write the file. Do not invent colours, numbers or facts; where you do not know, write \"TO CONFIRM\".\n\nMy website: [URL]\n\nPHASE 1, questions. Before asking, read the website if there is one and tell me in five lines what you see: name, what the brand does, the colours and type you can detect, the tone of the text.\n\nGroup A, the brand.\n1. Brand name, exactly as it should be written.\n2. One sentence: who you are and what you do.\n3. Who makes things in your name today? (you, a colleague, an agency, a freelancer, an AI)\n\nGroup B, the formats. This is the question that changes most from brand to brand, so I will not guess.\n4. Which formats do you need the guidelines to cover? Pick from this list and add your own:\n   - social post (square) · social post (vertical) · carousel · story\n   - slide deck · one-pager / sell sheet · poster · invitation · certificate\n   - newsletter header · email signature · website hero · ad banner\n   - video opening / closing card · thumbnail · podcast cover\n   - document cover · business card · badge\n5. For each one you picked: where does it get used, and is there an existing piece I can look at?\n   From what I saw on your site, I suggest these as defaults: [the assistant proposes 3 to 5 formats it can infer from the site]. Keep, remove or add.\n\nGroup C, the rules.\n6. Colours: do you have hex values, or should I read them from the site and you confirm?\n7. Type: the fonts you use, or \"read them from the site\".\n8. Voice: three words for how the brand sounds, and three words for how it must never sound.\n9. Facts: numbers and claims the brand may state in public, each with where it is already published. Anything not on this list, a model must not say.\n10. Languages, by channel.\n11. What must always wait for a human yes? (publishing, naming people or clients, numbers, anything else)\n\nPHASE 2, the file. Fill in the template below. Put the colours and type in the block at the top. In the text, write one section per format I picked, with size, margins, which colours it uses and one rule that makes it recognisable. Mark every value you deduced rather than heard from me with \"TO CONFIRM\". Finish by listing the TO CONFIRM items so I can go through them.\n\n[paste TEMPLATE.md here]",
+    "model": "genel",
+    "model_families": [
+      "genel"
+    ],
+    "model_fit": [
+      {
+        "basis": "repository_metadata",
+        "checked_at": "2026-12-04",
+        "family": "genel",
+        "model_id": null,
+        "model_version": null,
+        "provider": "any",
+        "tested": false
+      }
+    ],
+    "redistribution": "full_text",
+    "review_status": "candidate",
+    "risk_level": "unknown",
+    "risk_tags": [],
+    "sensitivity": "none",
+    "tags": [
+      "otomatik-kesif",
+      "aday"
+    ],
+    "tarama": [],
+    "task_types": [
+      "genel",
+      "yazi",
+      "gorsel",
+      "yaratici",
+      "ajan"
+    ],
+    "usage_notes": "Otomatik keşif; modelde denenmiş ya da içerikçe onaylanmış olduğu anlamına gelmez.",
+    "warnings": []
+  },
   "discovered-21aa4ff553694cc1b81cb66b": {
     "aciklama": "redamancy231-create/prompt-tdd-methodology deposundaki examples/a2-prep-exec-post/prompt_A.md kaydından keşfedildi. Kaynak ve lisans ayrıntısını incele.",
     "aciklama_en": "Discovered from redamancy231-create/prompt-tdd-methodology/examples/a2-prep-exec-post/prompt_A.md. Check the source and redistribution status.",
